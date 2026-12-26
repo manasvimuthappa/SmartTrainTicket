@@ -1,16 +1,41 @@
-# React + Vite
+# Smart Train Ticket Vending Machine Using Finite Automata
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Introduction
+SmartTrainTicket is a web-based train ticket vending machine developed using React.js, HTML, CSS and JavaScript. It uses the concept of Finite State Machines (FSM) to simulate the process of booking train tickets.
 
-Currently, two official plugins are available:
+## Features
+- Welcome screen
+- Source station selection
+- Destination station selection
+- Automatic fare calculation
+- Payment simulation
+- Digital ticket generation
+- Transaction history
+- FSM diagram visualization
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Technology Stack
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- Vite
+- LocalStorage
 
-## React Compiler
+## Route
+Mysore → Mandya → Maddur → Channapatna → Ramanagara → Bengaluru
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## How to Run
 
-## Expanding the ESLint configuration
+1. Clone the repository.
+2. Install dependencies:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+   npm install
+
+3. Start the development server:
+
+   npm run dev
+
+4. Open the local URL displayed in the terminal.
+
+## Project Objective
+The objective is to demonstrate how Finite State Machines can be applied to a real-world ticket vending system by representing each booking stage as a state and each user action as a transition.
