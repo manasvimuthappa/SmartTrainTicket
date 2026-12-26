@@ -26,13 +26,10 @@ Mysore → Mandya → Maddur → Channapatna → Ramanagara → Bengaluru
 
 ## How to Run
 
-1. Clone the repository.
+1. Clone the repository:                                                                    git clone https://github.com/manasvimuthappa/SmartTrainTicket.git  
 2. Install dependencies:
-
    npm install
-
 3. Start the development server:
-
    npm run dev
 
 4. Open the local URL displayed in the terminal.
